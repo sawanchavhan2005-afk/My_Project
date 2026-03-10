@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exam Seat Allocation</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="center-container">
+
+  <h1>Exam Seat Allocation System</h1>
+
+  <div class="container">
+
+    <h2>Allocate Seat</h2>
+    <input type="text" id="name" placeholder="Enter Student Name" />
+    <input type="number" id="roll" placeholder="Enter Roll Number" />
+    <button onclick="allocateSeat()">Allocate Seat</button>
+
+    <h2>Delete Allocation</h2>
+    <input type="text" id="deleteInput" placeholder="Enter Seat Number or Name" />
+    <button onclick="deleteAllocation()">Delete Allocation</button>
+
+    <h2>Seat Layout</h2>
+    <div id="seatGrid"></div>
+
+    <div id="result"></div>
+
+    <button onclick="goToStudentList()">View All Students</button>
+  </div>
+
+</div>
+
+<script src="practical.js"></script>
+<script src="particles.js"></script>
+</body>
+</html>

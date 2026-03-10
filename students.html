@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Student List</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="center-container">
+
+  <h1>Allocated Students</h1>
+
+  <div class="container">
+
+    <input
+      type="text"
+      id="searchName"
+      placeholder="Search Student"
+      oninput="searchStudent()"
+    />
+
+    <table id="studentTable">
+      <thead>
+        <tr class="table-header">
+          <th>Seat</th>
+          <th>Roll Number</th>
+          <th>Name</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <button onclick="goBack()">Back to Allocation</button>
+  </div>
+</div>
+
+<script src="practical.js"></script>
+<script src="particles.js"></script>
+</body>
+</html>
